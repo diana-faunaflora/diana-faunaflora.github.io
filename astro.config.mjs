@@ -39,6 +39,8 @@ export default defineConfig({
         { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
         { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+        // Hulp voor bezoekers uit de ingebouwde browser van Facebook, Instagram en andere apps.
+        { tag: 'script', attrs: { src: '/inapp.js', defer: true } },
       ],
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
       lastUpdated: false,
